@@ -31,7 +31,8 @@ Release instructions from [the release checklist wiki](https://github.com/pandas
 
 ## Update master for new dev version
 - [ ] Bump the [``__init__.py`` ``__version__``](https://github.com/pandas-dev/pydata-sphinx-theme/blob/master/pydata_sphinx_theme/__init__.py#L11) and add `dev0` to it. e.g.: `v0.2.1dev0`.
-- [ ] Push to master.
+- [ ] Make a dev version commit: ``git commit -m 'DEV: v0.2.1dev0'``
+- [ ] Push the DEV commit ``git push upstream master``
 - [ ] Celebrate, you're done!
 ```
 
