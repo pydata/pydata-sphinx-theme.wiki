@@ -3,6 +3,8 @@
 the `pydata-sphinx-theme` follows [semantic version numbers](https://packaging.python.org/guides/distributing-packages-using-setuptools/#semantic-versioning-preferred). Here are the steps to release a new version:
 
 ```
+Release instructions from [the release checklist wiki](https://github.com/pandas-dev/pydata-sphinx-theme/wiki/Release-checklist).
+
 - [ ] [Create a new issue](https://github.com/pandas-dev/pydata-sphinx-theme/issues/new/choose) to track the release and copy this list into it. Use this as a checklist for your release.
 - [ ] Bump the version and commit it
   - [ ] Remove `dev0` from the version in [``__init__.py`` ``__version__``](https://github.com/pandas-dev/pydata-sphinx-theme/blob/master/pydata_sphinx_theme/__init__.py#L11)
