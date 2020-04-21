@@ -22,7 +22,7 @@ Release instructions from [the release checklist wiki](https://github.com/pandas
 ## Confirm uploads
 (wait a few minutes to let the package pages update)
 - [ ] Confirm that [the PyPI version is updated](https://pypi.org/project/pydata-sphinx-theme/)
-- [ ] Confirm that [the conda-forge version](https://anaconda.org/conda-forge/pydata-sphinx-theme) is updated automatically after uploading to PyPI
+- [ ] [The conda-forge version](https://anaconda.org/conda-forge/pydata-sphinx-theme) will be updated automatically after pushing to PyPI
 
 ## GitHub release
 - [ ] [Make a GitHub release](https://github.com/pandas-dev/pydata-sphinx-theme/releases/new)
