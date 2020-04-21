@@ -1,12 +1,24 @@
-Releasing:
+# Release instructions
 
-* Bump the version in ``__init__.py`` ``__version__``
-* Make a release commit: ``git commit -m 'RLS: v0.2.0'``
-* Tag the commit using an annotated tag. ``git tag -a v0.2.0 -m "Version 0.2.0"``
-* Push the RLS commit ``git push upstream master``
-* Also push the tag! ``git push upstream --tags ``
-* Create sdist and wheel: 
-  * ``python setup.py sdist``
-  * ``python setup.py bdist_wheel --universal``
-* Upload to PyPI: ``twine upload dist/*``
-* conda-forge should be updated automatically once uploaded to PyPI
+the `pydata-sphinx-theme` follows [semantic version numbers](https://packaging.python.org/guides/distributing-packages-using-setuptools/#semantic-versioning-preferred). Here are the steps to release a new version:
+
+```
+- [ ] [Create a new issue](https://github.com/pandas-dev/pydata-sphinx-theme/issues/new/choose) to track the release and copy this list into it. Use this as a checklist for your release.
+- [ ] Bump the version and commit it
+  - [ ] Remove `dev0` from the version in [``__init__.py`` ``__version__``](https://github.com/pandas-dev/pydata-sphinx-theme/blob/master/pydata_sphinx_theme/__init__.py#L11)
+  - [ ] Make a release commit: ``git commit -m 'RLS: v0.2.0'``
+  - [ ] Push the RLS commit ``git push upstream master``
+- [ ] Create sdist and wheel and upload to PyPI: 
+  - [ ] ``python setup.py sdist``
+  - [ ] ``python setup.py bdist_wheel --universal``
+  - [ ] Upload to PyPI [using `twine`](https://pypi.org/project/twine/): ``twine upload dist/*``
+- [ ] Confirm that [the PyPI version is updated](https://pypi.org/project/pydata-sphinx-theme/)
+- [ ] Confirm that [the conda-forge version](https://anaconda.org/conda-forge/pydata-sphinx-theme) is updated automatically after uploading to PyPI
+- [ ] [Make a GitHub release](https://github.com/pandas-dev/pydata-sphinx-theme/releases/new)
+  - [ ] Call the release the current version, e.g. `v0.2.0` and pin it to `master`
+  - [ ] Add some simple release notes. If you wish, use [`github-activity` to generate a changelog](https://github.com/choldgraf/github-activity).
+- [ ] Bump the [``__init__.py`` ``__version__``](https://github.com/pandas-dev/pydata-sphinx-theme/blob/master/pydata_sphinx_theme/__init__.py#L11) and add `dev0` to it. e.g.: `v0.2.1dev0`.
+- [ ] Push to master.
+- [ ] Celebrate, you're done!
+```
+
