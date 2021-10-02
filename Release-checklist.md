@@ -15,11 +15,6 @@ and copy/paste the steps below to release a new version. Close the issue when it
  After a few minutes, confirm that [the PyPI version is updated](https://pypi.org/project/pydata-sphinx-theme/)
   - [ ] If it's a minor/major version bump, add some simple release notes.
         If you wish, use [`github-activity` to generate a changelog](https://github.com/choldgraf/github-activity, eg `github-activity pydata/pydata-sphinx-theme --since v0.2.2 --until v0.3.0`).
-- [ ] Commit and push to master
-      ```
-      git commit -m "dev version bump"
-      git push upstream master
-      ```
 - [ ] Celebrate, you're done!
 ```
 
