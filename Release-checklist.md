@@ -17,7 +17,6 @@ and copy/paste the steps below to release a new version. Close the issue when it
         If you wish, use [`github-activity` to generate a changelog](https://github.com/choldgraf/github-activity, eg `github-activity pydata/pydata-sphinx-theme --since v0.2.2 --until v0.3.0`).
 - [ ] Bump the [``__init__.py`` ``__version__``](https://github.com/pydata/pydata-sphinx-theme/blob/master/pydata_sphinx_theme/__init__.py#L11) and add `dev0` to it. e.g.: `v0.2.1dev0`.
 - [ ] Commit and push to master
-      
       ```
       git commit -m "dev version bump"
       git push upstream master
