@@ -14,7 +14,7 @@ and copy/paste the steps below to release a new version. Close the issue when it
   - [ ] This will trigger [this github action job](https://github.com/pandas-dev/pydata-sphinx-theme/blob/master/.github/workflows/tests.yml#L66). Ensure that it completes in the [actions tab](https://github.com/pandas-dev/pydata-sphinx-theme/actions)
  After a few minutes, confirm that [the PyPI version is updated](https://pypi.org/project/pydata-sphinx-theme/)
   - [ ] If it's a minor/major version bump, add some simple release notes.
-        If you wish, use [`github-activity` to generate a changelog](https://github.com/choldgraf/github-activity, eg `github-activity pydata/pydata-sphinx-theme --since v0.2.2 --until v0.3.0`).
+        If you wish, use [`github-activity` to generate a changelog](https://github.com/choldgraf/github-activity), eg `github-activity pydata/pydata-sphinx-theme --since v0.2.2 --until v0.3.0`.
 - [ ] Celebrate, you're done!
 ```
 
