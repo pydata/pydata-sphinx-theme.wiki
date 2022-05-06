@@ -9,6 +9,7 @@ and copy/paste the steps below to release a new version. Close the issue when it
 - [ ] Bump `__version__` in [``__init__.py``](https://github.com/pydata/pydata-sphinx-theme/blob/38dadd72535da443163783dc9e5ff2ec382963f5/src/pydata_sphinx_theme/__init__.py#L16).
   - Use [semantic versioning](https://semver.org/) to decide whether it's a major, minor, or patch bump.
   - Before we have released 1.0, treat minor versions as breaking releases, and patch versions as feature / patch releases.
+- [ ] Update our version switcher `.json` file with the new version
 - [ ] Make a release commit: ``git commit -m 'RLS: v0.2.0'``
 - [ ] Push the RLS commit ``git push upstream master``
 - [ ] [Make a GitHub release](https://github.com/pandas-dev/pydata-sphinx-theme/releases/new)
