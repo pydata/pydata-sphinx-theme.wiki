@@ -31,7 +31,7 @@ Close the issue when it is done.
 - [ ] Confirm that [the PyPI version is updated](https://pypi.org/project/pydata-sphinx-theme/)
 - [ ] Celebrate, you're done!
 
-[^semantic-version]: Use [semantic versioning](https://semver.org/) to decide whether it's a major, minor, or patch bump. Before we have released `1.0`, treat minor versions as breaking releases, and patch versions as feature / patch releases.
+[^semantic-version]: Use [semantic versioning](https://semver.org/) to decide whether it's a major, minor, or patch bump. Before we have released `1.0`, treat minor versions as breaking releases, and patch versions as feature / patch releases. **If this is a release candidate**, tag it like `0.1rc1`.
 
 [^github-activity]: If you wish, use [`github-activity` to generate a changelog](https://github.com/choldgraf/github-activity), eg `github-activity pydata/pydata-sphinx-theme --since v0.2.2 --until v0.3.0`.
 ```
