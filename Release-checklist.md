@@ -17,7 +17,7 @@ These steps should be taken in order to create a new release![^release-refs]
 
 - [ ] Bump `__version__` in [``__init__.py``](https://github.com/pydata/pydata-sphinx-theme/blob/38dadd72535da443163783dc9e5ff2ec382963f5/src/pydata_sphinx_theme/__init__.py#L16)
 - [ ] Update our version switcher `.json` file with the new version
-- [ ] Make a release commit: ``git commit -m 'RLS: v0.2.0'``
+- [ ] Make a release commit: ``git commit -m 'bump: 0.1.9 → 0.2.0'``
 - [ ] Push the RLS commit ``git push upstream main``
 - [ ] If a **release candidate** is needed, tick this box when we're now ready for a full release.
 
