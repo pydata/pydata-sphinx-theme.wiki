@@ -31,7 +31,7 @@ These steps should be taken in order to create a new release![^release-refs]
 - [ ] Confirm that the release completed
     - [The `publish` github action job](https://github.com/pydata/pydata-sphinx-theme/blob/9665190a8a5fbde0de7e7fc6e3608f43de52ec23/.github/workflows/tests.yml#L164-L184) has completed successfully in the [actions tab](https://github.com/pydata/pydata-sphinx-theme/actions).
     - [The PyPI version is updated](https://pypi.org/project/pydata-sphinx-theme/)
-- [ ] hide the previous patch version build in the RDT interface if needed.
+- [ ] Hide the previous patch version build in the RDT interface if needed.
 - [ ] Celebrate, you're done!
 
 [^release-refs]: Taken from [the release checklist in our wiki](https://github.com/pydata/pydata-sphinx-theme/wiki/Release-checklist). See [the release documentation](https://pydata-sphinx-theme.readthedocs.io/en/latest/contribute/policies.html#release-policy) for an overview of release processes.
