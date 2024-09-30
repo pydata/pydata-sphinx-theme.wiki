@@ -8,10 +8,11 @@ This page contains the steps to make a release and some helpful resources to get
 Close the issue when it is done.
 
 ```
-These steps should be taken in order to create a new release![^release-refs]
-**Double check for quality-control**
+These steps should be taken to create a new release![^release-refs]
+**Double-check for quality control**
 
 - [ ] There are no [open issues with a `block-release` label](https://github.com/pydata/pydata-sphinx-theme/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Ablock-release)
+- [ ] Check that the i18n files are up-to-date `tox run -m i18n` (if only the date is updated, all is good, otherwise, open a PR to update the files).
 
 **Prepare the codebase for a new version**
 
@@ -19,14 +20,14 @@ These steps should be taken in order to create a new release![^release-refs]
 - [ ] Update our version switcher `.json` file with the new version
 - [ ] Make a release commit: ``git commit -m 'bump: 0.1.9 → 0.2.0'``
 - [ ] Push the RLS commit ``git push upstream main``
-- [ ] If a **release candidate** is needed, tick this box when we're now ready for a full release.
+- [ ] If a **release candidate** is needed, tick this box when we're ready for a full release.
 
 **Make the release**
 
 - [ ] [Start a new GitHub release](https://github.com/pandas-dev/pydata-sphinx-theme/releases/new)
     - Call the release the current version, e.g. `v0.2.0`
     - In the **`Choose a Tag:`** dropdown, type in the release name (e.g., `v0.2.0`) and click "Create new tag"
-    - In the **`Target:`** dropdown, pin it to the release commit that you've just pushed.
+    - In the **`Target:`** dropdown, pin it to the release commit you've just pushed.
     - Add release notes in the field below (if it's a minor/major version bump)[^github-activity]
 - [ ] Confirm that the release completed
     - [The `publish` github action job](https://github.com/pydata/pydata-sphinx-theme/blob/9665190a8a5fbde0de7e7fc6e3608f43de52ec23/.github/workflows/tests.yml#L164-L184) has completed successfully in the [actions tab](https://github.com/pydata/pydata-sphinx-theme/actions).
